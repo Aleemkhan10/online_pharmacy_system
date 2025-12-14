@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Media — OnlineCare Pharmacy</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+
+  <style>
+    
+
+    .classic-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .gallery-card {
+      background: white;
+      padding: 10px;
+      border-radius: 8px;
+      box-shadow: 0 2px 7px rgba(0,0,0,0.15);
+      cursor: pointer;
+      transition: transform 0.25s;
+      text-align: center;
+    }
+
+    .gallery-card:hover {
+      transform: scale(1.05);
+    }
+
+    .gallery-photo {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .gallery-card p {
+      margin-top: 5px;
+      font-size: 0.95rem;
+      color: #333;
+    }
+
+   
+    .modal-image {
+      width: 100%;
+      max-height: 70vh;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+
+    @media (max-width: 768px) {
+      .classic-gallery {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 500px) {
+      .classic-gallery {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">OnlineCare Pharmacy</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="products.html">Products</a>
+    <a href="media.html" aria-current="page">Media</a>
+    <a href="contact.html">Contact</a>
+    <a href="auth.html">Login</a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-intro">
+    <h1>Media Gallery</h1>
+    <p class="lead">
+      Explore our gallery showcasing our pharmacy, services, team, and facilities.
+    </p>
+  </section>
+
+
+  <section class="classic-gallery">
+
+    <div class="gallery-card">
+      <img class="gallery-photo" src="./images/9cd3df87cf6e1a0f5e1bc6b07c8a1029.jpg" alt="Pharmacy Interior">
+      <p>Pharmacy Interior</p>
+    </div>
+
+    <div class="gallery-card">
+      <img class="gallery-photo" src="./images/medical-supplies-organized-neatly-hospital-storage-room_1079150-175761.avif" alt="Medicine Shelves">
+      <p>Medicine Shelves</p>
+    </div>
+
+    <div class="gallery-card">
+      <img class="gallery-photo" src="./images/4-OP-Consultation-Room.jpg" alt="Consultation Desk">
+      <p>Consultation Desk</p>
+    </div>
+
+    <div class="gallery-card">
+      <img class="gallery-photo" src="./images/elderly-patient-standing-hospital-counter-desk-paying-medical-consultation-credit-card-using-contactless-payment-old-273620188.webp" alt="Customer Counter">
+      <p>Customer Counter</p>
+    </div>
+
+    <div class="gallery-card">
+      <img class="gallery-photo" src="./images/co.cch-pharmacy-department.webp" alt="Pharmacy Staff Team">
+      <p>Pharmacy Staff Team</p>
+    </div>
+
+    <div class="gallery-card">
+      <img class="gallery-photo" src="./images/istockphoto-1421180062-170667a.jpg" alt="Delivery Service">
+      <p>Delivery Service</p>
+    </div>
+
+    <div class="gallery-card">
+      <img class="gallery-photo" src="./images/hospital.jpg" alt="Medical Equipment">
+      <p>Medical Equipment</p>
+    </div>
+
+    <div class="gallery-card">
+      <img class="gallery-photo" src="./images/MedicStorage-1.jpg" alt="Storage Area">
+      <p>Storage Area</p>
+    </div>
+
+    <div class="gallery-card">
+      <img class="gallery-photo" src="./images/health-consultation-doctor-patient-hospital-medicine-prescription-healthcare-help-medical-office-health-264256728.webp" alt="Health Consultation">
+      <p>Health Consultation</p>
+    </div>
+
+  </section>
+</main>
+
+
+<footer>
+  <p>© 2025 OnlineCare Pharmacy — Prototype</p>
+</footer>
+
+</body>
+</html>

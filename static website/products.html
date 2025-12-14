@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — OnlineCare Pharmacy</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="./script.js"></script>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">OnlineCare Pharmacy</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="products.html" aria-current="page">Products</a>
+    <a href="media.html">Media</a>
+    <a href="contact.html">Contact</a>
+    <a href="auth.html">Login</a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-intro">
+    <h1>Our Products</h1>
+    <p class="lead">
+      Browse a selection of trusted pharmacy products.  
+      Click "Order Now" to open a demo order form.
+    </p>
+  </section>
+
+  <!-- PRODUCT GRID -->
+  <section class="product-grid">
+
+    <!-- Product 1 -->
+    <article class="product-card">
+      <img src="./images/Pfizer-Paracetamol-500mg-Film-Coated-Tablets-24s (1).jpg" 
+           alt="Paracetamol tablets" class="product-img">
+      <h3>Paracetamol 500mg</h3>
+      <p>Effective pain relief tablets.</p>
+      <button onclick="openOrderForm('Paracetamol 500mg')">Order Now</button>
+
+    </article>
+
+    <!-- Product 2 -->
+    <article class="product-card">
+      <img src="./images/NA418 (1).jpeg" 
+           alt="Vitamin C tablets" class="product-img">
+      <h3>Vitamin C Tablets</h3>
+      <p>Boost your daily immunity.</p>
+      <button onclick="openOrderForm('Vitamin C Tablets')">Order Now</button>
+    </article>
+
+    <!-- Product 3 -->
+    <article class="product-card">
+      <img src="./images/cough-relief-syrup.jpg" 
+           alt="Cough syrup bottle" class="product-img">
+      <h3>Cough Syrup</h3>
+      <p>Fast relief for cold & cough symptoms.</p>
+      <button onclick="openOrderForm('Cough Syrup')">Order Now</button>
+    </article>
+
+    <!-- Product 4 -->
+    <article class="product-card">
+      <img src="./images/61csGuRNN8L.jpg" 
+           alt="Antiseptic cream" class="product-img">
+      <h3>Antiseptic Cream</h3>
+      <p>First aid for cuts, burns and scrapes.</p>
+      <button onclick="openOrderForm('Antiseptic Cream')">Order Now</button>
+    </article>
+
+  </section>
+</main>
+
+
+<!-- ORDER FORM MODAL -->
+<div id="orderModal" class="modal">
+  <div class="modal-content">
+    <span class="modal-close" onclick="closeOrderForm()">&times;</span>
+    <h2>Order Form</h2>
+
+    <form id="orderForm" onsubmit="return validateOrderForm()">
+      <label>Product</label>
+      <input type="text" id="productName" readonly>
+
+      <label>Your Name*</label>
+      <input type="text" id="customerName" required>
+
+      <label>Address*</label>
+      <input type="text" id="customerAddress" required>
+
+      <label>Postcode*</label>
+      <input type="text" id="postcode" required>
+
+      <label>Quantity*</label>
+      <input type="number" id="quantity" min="1" max="10" required>
+
+     
+
+      <button type="submit">Place Order</button>
+      <button type="button" onclick="closeOrderForm()" class="secondary">Cancel</button>
+    </form>
+  </div>
+</div>
+
+</div>
+
+<footer>
+  <p>© 2025 OnlineCare Pharmacy</p>
+</footer>
+
+</body>
+</html>

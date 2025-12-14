@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login — OnlineCare Pharmacy</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">OnlineCare Pharmacy</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="products.html">Products</a>
+    <a href="media.html">Media</a>
+    <a href="contact.html">Contact</a>
+    <a href="auth.html" aria-current="page">Login</a>
+  </nav>
+</header>
+
+<main>
+  <section class="auth-section">
+
+```
+<h1>Login</h1>
+<p class="lead">
+  Enter your username and password.  
+
+</p>
+
+<form id="loginForm" onsubmit="return validateLoginForm()">
+
+  <label for="loginUser">Username</label>
+  <input id="loginUser" name="loginUser" required />
+
+  <label for="loginPass">Password</label>
+  <input id="loginPass" name="loginPass" type="password" required minlength="8" />
+
+  <button type="submit">Log In</button>
+
+  <div id="loginFeedback" aria-live="polite" class="feedback-box"></div>
+</form>
+```
+
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 OnlineCare Pharmacy — Prototype</p>
+</footer>
+
+</body>
+</html>
